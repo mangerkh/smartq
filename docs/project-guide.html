@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>دليل مشروع SmartQuiz AI</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm 14mm 14mm 14mm;
+    }
+    body {
+      font-family: 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+      color: #0f172a;
+      background: #ffffff;
+      line-height: 1.65;
+      margin: 0;
+      padding: 0;
+      font-size: 13px;
+    }
+    .cover-banner {
+      background: linear-gradient(135deg, #06091e 0%, #131c4e 55%, #3b0764 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      border-bottom: 5px solid #00d4ff;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 245, 212, 0.18);
+      border: 1px solid #00f5d4;
+      color: #7efce8;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px 0;
+      font-size: 26px;
+      color: #00f5d4;
+    }
+    .subtitle {
+      font-size: 16px;
+      font-weight: bold;
+      color: #f8fafc;
+      margin: 0 0 14px 0;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .meta-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12px;
+    }
+    .meta-card strong {
+      display: block;
+      color: #7efce8;
+      font-size: 11px;
+    }
+    h2 {
+      font-size: 16px;
+      color: #0f172a;
+      border-right: 4px solid #0284c7;
+      padding-right: 10px;
+      margin: 18px 0 8px 0;
+      background: #f1f5f9;
+      padding-top: 5px;
+      padding-bottom: 5px;
+      border-radius: 6px;
+    }
+    p {
+      margin: 6px 0 10px 0;
+    }
+    .cards-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 8px 0;
+    }
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 8px 0;
+    }
+    .box {
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 11px 13px;
+      background: #f8fafc;
+      break-inside: avoid;
+    }
+    .box-title {
+      font-weight: bold;
+      color: #0369a1;
+      margin-bottom: 4px;
+      font-size: 13px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+      font-size: 12px;
+      break-inside: avoid;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 7px 10px;
+      text-align: right;
+    }
+    th {
+      background: #0f172a;
+      color: #ffffff;
+    }
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    ul {
+      margin: 4px 0 10px 0;
+      padding-right: 18px;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    .footer {
+      margin-top: 16px;
+      padding-top: 8px;
+      border-top: 1px solid #cbd5e1;
+      font-size: 11px;
+      color: #475569;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cover-banner">
+    <div class="badge">الدليل التعريفي والتقني الشامل • العام الأكاديمي 2026–2027م</div>
+    <h1>SmartQuiz AI — الاختبارات التكيفية الذكية</h1>
+    <p class="subtitle">تطبيق ويب وهاتف ذكي للتعلّم النقال الواعي بالسياق في مقرر «مقدمة في الحاسوب»</p>
+    <div class="meta-grid">
+      <div class="meta-card">
+        <strong>إعداد الطالب</strong>
+        محمد محسن موسى
+      </div>
+      <div class="meta-card">
+        <strong>إشراف الدكتور</strong>
+        د.م. عبدالعزيز عصام خليل
+      </div>
+      <div class="meta-card">
+        <strong>المقرر المستهدف</strong>
+        مقدمة في الحاسوب (36 سؤالاً معتمداً)
+      </div>
+    </div>
+  </div>
+
+  <h2>1. ما هو مشروع SmartQuiz AI؟</h2>
+  <p>
+    <strong>SmartQuiz AI</strong> هو منصة تعليمية ذكية متوافقة مع الهواتف الذكية والحواسيب، صُممت لدعم طلبة الجامعات في مراجعة مفاهيم مقرر <strong>«مقدمة في الحاسوب»</strong> عبر جلسات تعلم قصيرة ومركزة. يعالج المشروع مشكلة الاختبارات التقليدية التي تقدم الأسئلة نفسها للجميع وتكتفي بالدرجة النهائية، وذلك عبر الجمع بين <strong>التقييم التكيفي البرمجي الموثوق</strong> و<strong>الذكاء الاصطناعي التوليدي (Gemini API)</strong> و<strong>التعلّم النقال الواعي بالسياق</strong>.
+  </p>
+
+  <h2>2. كيف يعمل النظام؟ (آلية العمل خطوة بخطوة)</h2>
+  <div class="cards-3">
+    <div class="box">
+      <div class="box-title">أولاً: التسجيل السريع والسياق</div>
+      يدخل الطالب اسمه ويضغط <strong>«ابدأ»</strong> ليُحفظ ملفه وإنجازاته في قاعدة البيانات المحلية (<code>students_db.json</code>)، ويرصد النظام سياق التعلّم (الوقت، الجهاز، الشبكة، ونشاط الطالب).
+    </div>
+    <div class="box">
+      <div class="box-title">ثانياً: التشخيص التفاعلي</div>
+      يجيب الطالب عن <strong>5 أسئلة تشخيصية</strong> موزعة على مستويات بلوم، مع إمكانية التنقل الحر وطلب تلميح قبل التثبيت. يصحح الخادم الإجابات برمجياً ويحدد المستوى المبدئي.
+    </div>
+    <div class="box">
+      <div class="box-title">ثالثاً: المتابعة التكيفية وAI</div>
+      يتدرج النظام تلقائياً (مبتدئ ↔ متوسط ↔ متقدم) بناءً على صحة الإجابة وسرعة الاستجابة وسياق الطالب، ويولد Gemini شروحات فورية وخطة مراجعة مخصصة.
+    </div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>نتيجة الاختبار التشخيصي</th>
+        <th>التصنيف المبدئي</th>
+        <th>نقطة بداية المتابعة التكيفية</th>
+        <th>سلوك المحرك التكيفي أثناء الجلسة</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>0 – 2 من 5</td>
+        <td>يحتاج إلى دعم</td>
+        <td>مستوى مبتدئ</td>
+        <td>يثبت الأساسيات بشروح مبسطة ويرتقي تدريجياً عند الإتقان</td>
+      </tr>
+      <tr>
+        <td>3 – 4 من 5</td>
+        <td>متوسط</td>
+        <td>مستوى متوسط</td>
+        <td>يصعد للمتقدم عند الإجابة الصحيحة ويدعم الأساس عند الخطأ</td>
+      </tr>
+      <tr>
+        <td>5 من 5</td>
+        <td>متقدم</td>
+        <td>مستوى متقدم</td>
+        <td>يطرح أسئلة تطبيقية عالية المستوى ويختبر الجاهزية السريعة</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. التعلّم النقال الواعي بالسياق (Context-Aware Learning)</h2>
+  <p>
+    يستشعر التطبيق إشارات السياق الفعلية (الفترة الزمنية، نوع الجهاز وحجم الشاشة، نسبة البطارية، وحالة الاتصال بالإنترنت) ويتيح للطالب اختيار وضعه الفوري، مما يغيّر سلوك الاختبار والوكيل الذكي تلقائياً:
+  </p>
+  <div class="cards-2">
+    <div class="box">
+      <div class="box-title">🚌 أثناء التنقل والمواصلات (جلسة خاطفة)</div>
+      يقلص طول الشروح إلى جملتين مركزتين، يفعّل القراءة الصوتية العربية (Web Speech)، ويخفف الحمل المعرفي عند الخطأ.
+    </div>
+    <div class="box">
+      <div class="box-title">🏛️ الحرم الجامعي (بين المحاضرات)</div>
+      تدرج متوازن بين الأسئلة التذكرية والتطبيقية مع أمثلة جامعية عملية ومباشرة.
+    </div>
+    <div class="box">
+      <div class="box-title">🌙 تركيز عميق (الدراسة المنزلية)</div>
+      شروح تحليلية معمقة ومقارنات معمارية ومنطقية تفصيلية لبناء الفهم العميق.
+    </div>
+    <div class="box">
+      <div class="box-title">⚡ وضع الاستعداد للامتحان</div>
+      يرصد سرعة الإجابة الزمنية بالثواني، ويرقّي الصعوبة بسرعة عند الإجابات السريعة الدقيقة مع تنبيه لفخاخ الأسئلة.
+    </div>
+  </div>
+
+  <h2>4. أبرز المميزات التقنية والتعليمية المبتكرة</h2>
+  <ul>
+    <li><strong>فقاعة الوكيل الذكي الثابتة يسار الشاشة (SmartAgent):</strong> ترافق الطالب في كل الشاشات، تقرأ السؤال الحالي دون كشف الحل مباشرة، وتقدم تلميحات سقراطية وقراءة صوتية.</li>
+    <li><strong>صفحة استوديو الوكيل الذكي ومختبر الحاسوب:</strong> مساحة مستقلة بـ 3 أوضاع (المعلم التفاعلي، محلل الأخطاء، مرشد المختبر) مع <strong>مختبر تحويل عددي 8-Bit حيّ</strong> (عشري/ثنائي/ست عشري) و<strong>محاكي بوابات منطقية (AND/OR/XOR/NAND)</strong>.</li>
+    <li><strong>خريطة المفاهيم التكيفية وعيادة الإتقان الذكية:</strong> تعرض مفاهيم المقرر بألوان الإتقان (🟢 متقن / 🔴 يحتاج دعماً)، وبالضغط على أي مفهوم تفتح عيادة تقدم تشبيهاً بصرياً وتمرين تحقق فوري.</li>
+    <li><strong>بنك أسئلة مرجعي موثوق (36 سؤالاً):</strong> يغطي مكونات الحاسوب والمعالج والذاكرة، والأنظمة العددية والبوابات المنطقية، وأنظمة التشغيل والشبكات.</li>
+    <li><strong>المرونة عند انقطاع الإنترنت:</strong> وجود زر محاكاة انقطاع الاتصال مع تحوّل تلقائي إلى التفسير المرجعي المحلي وبطاقات المراجعة السريعة ثلاثية الأبعاد (3D Flashcards).</li>
+    <li><strong>بوابة التحقق الأكاديمي وقاعدة بيانات الطلبة:</strong> تحفظ بيانات الطالب، نقاط XP، الرتبة، الإنجازات، وسجل مراجعة ورفض مخرجات الذكاء الاصطناعي غير الدقيقة، إضافة إلى حماية مفتاح Gemini API على الخادم فقط.</li>
+  </ul>
+
+  <h2>5. المعمارية البرمجية والتقنيات المستخدمة</h2>
+  <div class="box">
+    <strong>مسار البيانات:</strong>
+    واجهة الويب والهاتف (React + Vite + Tailwind CSS) ⟷ خادم التطبيق الوسيط (Node.js + Express) ⟷ قاعدة البيانات المحلية (<code>students_db.json</code> + <code>questions.json</code>) + خدمة <strong>Google Gemini API</strong> لتوليد الشروح والتوصيات.
+    <br />
+    <strong>التشغيل المستقل:</strong> يتوفر المشروع كحزمة قابلة للتشغيل المباشر بنقرة واحدة عبر الملف التنفيذي <code>SmartQuiz-AI.exe</code> الذي يشغّل الخادم والواجهة معاً ويفتح المتصفح تلقائياً.
+  </div>
+
+  <div class="footer">
+    مشروع SmartQuiz AI • مقرر مقدمة في الحاسوب • إعداد الطالب: محمد محسن موسى • إشراف: د.م. عبدالعزيز عصام خليل • 2026–2027م
+  </div>
+
+</body>
+</html>

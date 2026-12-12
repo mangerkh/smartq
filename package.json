@@ -1,0 +1,36 @@
+{
+  "name": "smartquiz-ai",
+  "version": "1.0.0",
+  "description": "SmartQuiz AI - الاختبارات التكيفية الذكية في مقدمة في الحاسوب لدعم التعلم النقال",
+  "main": "server/index.js",
+  "bin": "server/index.js",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"node server/index.js\" \"npm.cmd --prefix client run dev\"",
+    "server": "node server/index.js",
+    "client": "npm.cmd --prefix client run dev",
+    "build": "npm.cmd --prefix client run build",
+    "package-exe": "npm.cmd run build && node scripts/package-windows.cjs",
+    "start": "node server/index.js",
+    "test": "node --test test/platform.test.cjs test/aiConfig.test.cjs"
+  },
+  "pkg": {
+    "scripts": [
+      "server/**/*.js"
+    ],
+    "assets": [
+      "server/data/questions.json",
+      "shared/studentIdentity.mjs",
+      "client/dist/**/*",
+      "SmartQuiz-AI-Project-Guide.pdf"
+    ]
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
